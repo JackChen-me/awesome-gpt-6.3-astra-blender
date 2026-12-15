@@ -6,6 +6,8 @@ Blender and 3D videos people made with OpenAI's GPT-6.3 Astra, credited to their
 
 **268 videos · 69 with the creator's prompt · updated Dec 15, 2026**
 
+**Star this repo to come back for more: new videos are added as creators post them.**
+
 ## Videos
 
 Videos with the creator's prompt come first.
