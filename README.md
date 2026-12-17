@@ -1,10 +1,12 @@
 # Awesome GPT-6.3 Astra Blender and 3D Videos
 
-A curated list of 309 Blender and 3D videos people made with OpenAI's GPT-6.3 Astra. Each one credits its creator and links to the original post, and 79 come with the prompt the creator shared. They're grouped by type below. GitHub can't play video, so click a thumbnail to watch it on agentplugins.pro, where you can also copy the creator's prompt in one click.
-
-### [Watch all 309 on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **309 videos · 79 with the creator's prompt · updated Dec 16, 2026**
+
+A curated list of Blender and 3D videos people made with OpenAI's GPT-6.3 Astra, grouped by type below. Click a thumbnail to watch it on agentplugins.pro, where you can copy the creator's prompt in one click when they shared one (GitHub can't play video). Each video credits its creator and links to the original post.
+
+### [Watch all 309 on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 **Star this repo to come back for more: new videos are added as creators post them.**
 
@@ -25,9 +27,9 @@ In each section, the videos with the creator's prompt come first, then the most 
 
 ## Recently added
 
-- **Dec 16, 2026:** 41 new videos, including [The Wandering Earth 2 Space Elevator in One 150-Second Shot](https://agentplugins.pro/ai-videos/gpt-6-3-astra/wandering-earth-space-elevator-4k-one-shot/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), [A 64 KiB Demo Written in ARM Assembly](https://agentplugins.pro/ai-videos/gpt-6-3-astra/arm-assembly-64k-demo/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender) and [Mar del Plata's Lost Seaside Promenade](https://agentplugins.pro/ai-videos/gpt-6-3-astra/mar-del-plata-rambla-1920s-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender).
-- **Dec 15, 2026:** 144 new videos, including [A Glass House in the Woods](https://agentplugins.pro/ai-videos/gpt-6-3-astra/glass-house-in-the-woods-4k/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), [A Train Station After the Apocalypse](https://agentplugins.pro/ai-videos/gpt-6-3-astra/post-apocalyptic-train-station-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender) and [Shionomiya, an Abandoned Subway Station](https://agentplugins.pro/ai-videos/gpt-6-3-astra/shionomiya-abandoned-subway-station/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender).
-- **Dec 14, 2026:** 65 new videos, including [Koenji Station Platform](https://agentplugins.pro/ai-videos/gpt-6-3-astra/koenji-station-platform-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), [The Old Summer Palace Before 1860](https://agentplugins.pro/ai-videos/gpt-6-3-astra/old-summer-palace-1860-restoration/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender) and [From an Orbital Station to Re-Entry](https://agentplugins.pro/ai-videos/gpt-6-3-astra/orbital-station-reentry-scifi/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender).
+- **Dec 16, 2026:** 41 new videos, including [The Wandering Earth 2 Space Elevator in One 150-Second Shot](https://agentplugins.pro/ai-videos/gpt-6-3-astra/wandering-earth-space-elevator-4k-one-shot/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), [A 64 KiB Demo Written in ARM Assembly](https://agentplugins.pro/ai-videos/gpt-6-3-astra/arm-assembly-64k-demo/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), and [Mar del Plata's Lost Seaside Promenade](https://agentplugins.pro/ai-videos/gpt-6-3-astra/mar-del-plata-rambla-1920s-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender).
+- **Dec 15, 2026:** 144 new videos, including [A Glass House in the Woods](https://agentplugins.pro/ai-videos/gpt-6-3-astra/glass-house-in-the-woods-4k/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), [A Train Station After the Apocalypse](https://agentplugins.pro/ai-videos/gpt-6-3-astra/post-apocalyptic-train-station-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), and [Shionomiya, an Abandoned Subway Station](https://agentplugins.pro/ai-videos/gpt-6-3-astra/shionomiya-abandoned-subway-station/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender).
+- **Dec 14, 2026:** 65 new videos, including [Koenji Station Platform](https://agentplugins.pro/ai-videos/gpt-6-3-astra/koenji-station-platform-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), [The Old Summer Palace Before 1860](https://agentplugins.pro/ai-videos/gpt-6-3-astra/old-summer-palace-1860-restoration/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender), and [From an Orbital Station to Re-Entry](https://agentplugins.pro/ai-videos/gpt-6-3-astra/orbital-station-reentry-scifi/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender).
 
 ## Videos with the creator's prompt
 
