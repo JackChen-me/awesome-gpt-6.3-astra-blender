@@ -10,6 +10,12 @@ A curated list of Blender and 3D videos people made with OpenAI's GPT-6.3 Astra,
 
 **Star this repo to come back for more: new videos are added as creators post them.**
 
+**Use it from your agent.** Install this list as a skill for Codex, Claude Code and other agents, then ask for what you want to make: it finds matching videos, the creators' prompts and where to play them.
+
+```bash
+npx skills add JackChen-me/awesome-gpt-6.3-astra-blender
+```
+
 ## Contents
 
 - [Recently added](#recently-added)
