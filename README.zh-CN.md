@@ -10,6 +10,12 @@
 
 **点个 Star，方便以后回来看：作者发布新视频后，我们会陆续加进来。**
 
+**在 Agent 里用。** 把这份合集装成 Codex、Claude Code 等 Agent 的 skill，说出你想做什么，它会找出同类视频、作者公开的提示词和试玩地址。
+
+```bash
+npx skills add JackChen-me/awesome-gpt-6.3-astra-blender
+```
+
 ## 目录
 
 - [最近更新](#最近更新)

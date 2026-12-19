@@ -10,6 +10,12 @@ OpenAI の GPT-6.3 Astra で作られた Blender・3D 動画を集めたリス�
 
 **Star を付けておくと、あとで見返せます。作者が新しい動画を公開するたびに追加しています。**
 
+**エージェントから使う。** このリストを Codex、Claude Code などのエージェントに skill として入れ、作りたいものを伝えると、近い動画、作者が公開したプロンプト、プレイできる場所を探してくれます。
+
+```bash
+npx skills add JackChen-me/awesome-gpt-6.3-astra-blender
+```
+
 ## 目次
 
 - [最近の追加](#最近の追加)
