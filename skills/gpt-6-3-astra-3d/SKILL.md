@@ -19,7 +19,7 @@ The user wants to make a 3D scene or video with GPT-6.3 Astra (or Codex, Claude 
 
 1. Read `cases.jsonl` next to this file. If you can reach the network, fetch the URL above instead: it has the newest entries.
 2. Filter by `type`: `product` (Product), `scene` (Scene), `character` (Character), `clay` (Clay), `other` (Other).
-3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `unity` (Unity), `roblox` (Roblox Studio), `other` (Other).
+3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `unity` (Unity), `other` (Other).
 4. Search `title` and `summary` for the user's own words.
 5. Keep `hasPrompt: true` first when the user wants a prompt to start from; otherwise keep the file's order.
 6. Show 3 to 6 that fit.
