@@ -1,11 +1,11 @@
 ---
 name: gpt-6-3-astra-3d
-description: "Find real Blender and 3D videos people made with GPT-6.3 Astra (320 so far): scenes, characters, product shots and clay animation, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a 3D scene, film or render they want to make with GPT-6.3 Astra, Codex or Claude Code, or asks what GPT-6.3 Astra can do in Blender."
+description: "Find real Blender and 3D videos people made with GPT-6.3 Astra (407 so far): scenes, characters, product shots and clay animation, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a 3D scene, film or render they want to make with GPT-6.3 Astra, Codex or Claude Code, or asks what GPT-6.3 Astra can do in Blender."
 ---
 
 # Blender and 3D videos made with GPT-6.3 Astra
 
-[awesome-gpt-6.3-astra-blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) collects Blender and 3D videos made with GPT-6.3 Astra, 320 so far, 79 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added (we count how often it's fetched, to see whether this skill gets used):
+[awesome-gpt-6.3-astra-blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) collects Blender and 3D videos made with GPT-6.3 Astra, 407 so far, 134 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added (we count how often it's fetched, to see whether this skill gets used):
 
 ```
 https://agentplugins.pro/skill-data/gpt-6-3-astra-3d/cases.jsonl
@@ -25,7 +25,7 @@ The user wants to make a 3D scene or video with GPT-6.3 Astra (or Codex, Claude 
 
 1. Read `cases.jsonl` next to this file. If you can reach the network, fetch the first URL above instead: it has the newest entries. If it fails, use the GitHub one, then the local file.
 2. Filter by `type`: `product` (Product), `scene` (Scene), `character` (Character), `clay` (Clay), `other` (Other).
-3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `unity` (Unity), `other` (Other).
+3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `unity` (Unity), `webgl` (WebGL), `python` (Python), `other` (Other).
 4. Search `title` and `summary` for the user's own words.
 5. Keep `hasPrompt: true` first when the user wants a prompt to start from; otherwise keep the file's order.
 6. Show 3 to 6 that fit.
