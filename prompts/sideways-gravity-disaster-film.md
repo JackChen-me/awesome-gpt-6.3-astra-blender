@@ -2,6 +2,8 @@
 
 By [Density \| AI 魔法师](https://x.com/Densitylucky) · [View on X](https://x.com/Densitylucky/status/2133573191788282332) · posted Dec 17, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sideways-gravity-disaster-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/EVEDensity/Density-List/blob/main/reels/09/prompt.txt). It belongs to Density \| AI 魔法师.
@@ -48,7 +50,5 @@ Copied word for word from [where the creator shared it](https://github.com/EVEDe
 2. **第 2 轮 · 90 秒完整带声初剪审片**：导出完整 90 秒带声初版 MP4，**使用原生音视频理解能力亲自完整观看并聆听**——重点排查：第 12 秒重力偏转的爆发力够不够炸？剪辑切换是否利落有大片节奏？物体坠落物理是否自然无穿模？配乐与音效是否严丝合缝卡在玻璃炸裂与水墙冲入节点上？左上角 `Density | AI魔法师` 水印是否清晰克制？
 3. **第 3 轮 · 终版精修与母带交付**：彻底修复审片发现的全部瑕疵，重新渲染输出终版影院级 MP4 `output/sideways_gravity_90s.mp4`，并向我汇报你的多轮审片发现与改进清单。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sideways-gravity-disaster-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

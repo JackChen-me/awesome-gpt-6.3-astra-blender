@@ -2,6 +2,8 @@
 
 By [なゆえんじん](https://x.com/nayuengin) · [View on X](https://x.com/nayuengin/status/2131481616233193778) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/rainy-future-city-night-mp4/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/nayuengin/status/2131481616233193778). It belongs to なゆえんじん.
@@ -17,7 +19,5 @@ Copied word for word from [where the creator shared it](https://x.com/nayuengin/
 
 長さは30〜45秒、1280×720 以上、24fps 以上。作り方は任せます（レンダリングするコードを書いて実行し、エンコードまで済ませること）。完成した mp4 のパスを最後に示してください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/rainy-future-city-night-mp4/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

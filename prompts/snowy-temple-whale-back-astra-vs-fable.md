@@ -2,6 +2,8 @@
 
 By [硅基爬山虎](https://x.com/siliconivy) · [View on X](https://x.com/siliconivy/status/2133155174038593796) · posted Dec 16, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/snowy-temple-whale-back-astra-vs-fable/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/siliconivy/status/2133155174902648879). It belongs to 硅基爬山虎.
@@ -23,7 +25,5 @@ Copied word for word from [where the creator shared it](https://x.com/siliconivy
 没人能回答你的问题，拿不准就自己定。
 交之前把成片从头到尾看一遍，每一秒截一张放大看，挑出最假的三处，改掉，再挑三处，再改。改到你愿意署上自己的名字再交，别急着交。最多两个小时。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/snowy-temple-whale-back-astra-vs-fable/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

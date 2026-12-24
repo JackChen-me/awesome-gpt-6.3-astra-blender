@@ -2,6 +2,8 @@
 
 By [Diego \| AI 🚀 - e/acc](https://x.com/diegocabezas01) · [View on X](https://x.com/diegocabezas01/status/2132823489136427135) · posted Dec 15, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/mount-rushmore-five-rendering-stacks/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/diegocabezas01/status/2132823490025636342). It belongs to Diego \| AI 🚀 - e/acc.
@@ -19,7 +21,5 @@ Use up to six hours if needed. Get a working scene on screen early, then inspect
 
 Deliver the runnable interactive scene, editable source, and one clear launch instruction. No MP4, prerecorded camera path, or screen recording. Tell me what you tested and what hardware you ran it on.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/mount-rushmore-five-rendering-stacks/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

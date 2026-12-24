@@ -2,6 +2,8 @@
 
 By [あぎ](https://x.com/agi_aibusi) · [View on X](https://x.com/agi_aibusi/status/2131618129122136156) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/meteor-punch-threejs-vs-cpp/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/agi_aibusi/status/2131618131265376660). It belongs to あぎ.
@@ -17,7 +19,5 @@ C++ × CUDAで、映画級のスーパーヒーロー映像を制作して。
 レイトレーシング、立体的な炎と煙、破壊物理、モーションブラー、ダイナミックなカメラワークを駆使して、
 Blenderや動画生成AIは使わず、コードのみで描画し、完成したMP4まで出力して。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/meteor-punch-threejs-vs-cpp/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

@@ -2,6 +2,8 @@
 
 By [Bhavy☄️](https://x.com/Bhavani_00007) · [View on X](https://x.com/Bhavani_00007/status/2133257759093383516) · [Play](https://staubbach-valley.gardenbook512.chatgpt.site) · posted Dec 16, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/three-walks-staubbach-kyoto-oia/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/bhavani2-c/staubbach-falls/blob/main/PROMPT.txt). It belongs to Bhavy☄️.
@@ -27,7 +29,5 @@ Integrate a peaceful, reactive real-time Web Audio soundscape and BGM layer (wit
 * Do not stop at writing code. Actually launch the scene in a browser, walk around it, and take screenshots from multiple viewpoints (the iconic wide angle down the wildflower footpath framing the chalets and waterfall, close-up beside the timber fence and chalet balcony, and looking up from near the waterfall base) to evaluate it visually. Detect broken scale (especially the towering vertical scale of the 300m cliffs versus the chalets), blown-out highlights on the snow or sky, crushed shadows under chalet roofs, floating grass or fence posts, and CG-specific plasticness, then iteratively refine the look (lookdev) until it approaches the references.
 * Use as many subagents as you like, appropriately dividing and parallelizing tasks such as “rendering foundation, HDR/GI, volumetric waterfall mist, and alpine atmospheric sky shaders,” “spatial structure of the U-shaped valley terrain, sheer limestone cliffs, gravel footpath, and distant snow-capped peaks,” “detailed architectural and environmental props including Swiss chalets, firewood stacks, geranium flower boxes, weathered wooden fences, and instanced alpine wildflower meadows,” “procedural PBR textures for aged timber, compacted gravel, and stratified cliff rock,” and “spatialized alpine ambient audio and peaceful BGM synthesis” to achieve an overwhelming density of detail.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/three-walks-staubbach-kyoto-oia/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

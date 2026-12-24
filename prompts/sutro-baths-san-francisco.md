@@ -2,6 +2,8 @@
 
 By [Sharif Shameem](https://x.com/sharifshameem) · [View on X](https://x.com/sharifshameem/status/2131470229683548483) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sutro-baths-san-francisco/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Transcribed from a screenshot [the creator posted](https://x.com/sharifshameem/status/2131472455046930477), so small typos are possible. It belongs to Sharif Shameem.
@@ -15,7 +17,5 @@ Make the scene incredibly detailed, with people doing things that appear realist
 
 it still looks like a video game. the interior looks fake. the exterior and surrounding area looks fake. figure out how to make it look like real footage. not a render. it looks fake. figure out how to make it look REAL. re-render. research how to make a scene look real. then do it. use subagents and pass them parts of the video and ask them to determine if it is real or fake, and to provide feedback as to why. then keep going until the subagents say they are real. do not stop until you pass the subagents test.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sutro-baths-san-francisco/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

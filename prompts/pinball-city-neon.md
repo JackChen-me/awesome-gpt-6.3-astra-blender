@@ -2,6 +2,8 @@
 
 By [Rez](https://x.com/RezAIT00) · [View on X](https://x.com/RezAIT00/status/2131486393125700094) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/pinball-city-neon/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/RezAIT00/agent-demos/blob/main/prompts/pinball-city/prompt.md). It belongs to Rez.
@@ -241,7 +243,5 @@ In your final reply, provide:
 - the live-page controls
 - a 3–5 line summary
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/pinball-city-neon/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

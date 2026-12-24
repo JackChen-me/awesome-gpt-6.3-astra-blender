@@ -2,6 +2,8 @@
 
 By [すーさん](https://x.com/su_nagomi) · [View on X](https://x.com/su_nagomi/status/2131946760885162256) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/misty-gorge-glass-greenhouse-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/su_nagomi/status/2131946766119678377). It belongs to すーさん.
@@ -51,7 +53,5 @@ Three.js、WebGL、GLSL、Python、FFmpegのみを使い、外部素材（画像
 
 まずは実行環境と処理性能の確認から始めてください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/misty-gorge-glass-greenhouse-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

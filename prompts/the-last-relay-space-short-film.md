@@ -2,6 +2,8 @@
 
 By [Density \| AI 魔法师](https://x.com/Densitylucky) · [View on X](https://x.com/Densitylucky/status/2133898387124846756) · posted Dec 18, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/the-last-relay-space-short-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/EVEDensity/Density-List/blob/main/reels/10/prompt.txt). It belongs to Density \| AI 魔法师.
@@ -54,7 +56,5 @@ Copied word for word from [where the creator shared it](https://github.com/EVEDe
 2. **第 2 轮 · 全片初剪与原生音视频审片**：导出 90 秒完整带声初版 MP4，**亲自观看并聆听整条 90 秒视频**——逐镜检查：剪辑切换是否流畅自然？运镜速度是否符合电影呼吸感？有没有几何穿模、粒子闪烁或阴影抖动？配乐高潮与第 52 秒信号光束发射是否严丝合缝？左上角 `Density | AI魔法师` 水印是否清晰克制？
 3. **第 3 轮 · 精修终版压制**：针对审片发现的所有细节问题进行深度精修，重新渲染并输出最终影院级母带 `output/the_last_relay_cinema.mp4`，同时汇报你的多轮优化改进清单与成片参数。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/the-last-relay-space-short-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

@@ -2,6 +2,8 @@
 
 By [Brucky](https://x.com/danikkk_wqs) · [View on X](https://x.com/danikkk_wqs/status/2131799712676127208) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/tokyo-elevated-station-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/danikkk_wqs/status/2131799873406030259). It belongs to Brucky.
@@ -34,7 +36,5 @@ Camera and output:
 
 Keep the code organized and performant, and make the result look as close to a real photo as possible.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/tokyo-elevated-station-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

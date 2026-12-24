@@ -2,6 +2,8 @@
 
 By [Arnau Font](https://x.com/senyorfont) · [View on X](https://x.com/senyorfont/status/2132025965081415921) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/parliament-of-catalonia-trailer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/senyorfont/status/2132060167235666276). It belongs to Arnau Font.
@@ -15,7 +17,5 @@ Crea una escena amb un nivell de detall extraordinari i plena de vida a l’inte
 
 Planifica bé el temps, tenint en compte que el lliurament final ha de ser una peça audiovisual de 60 segons, renderitzada amb Blender Cycles en resolució 4K a 24 FPS, i que treballes amb un xip M3 Pro. Tens llibertat per aturar qualsevol altre procés que estigui utilitzant la GPU i que pugui interferir en la teva feina.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/parliament-of-catalonia-trailer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

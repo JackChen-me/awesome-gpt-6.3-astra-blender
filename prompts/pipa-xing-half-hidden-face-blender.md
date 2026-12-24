@@ -2,6 +2,8 @@
 
 By [Shane](https://x.com/OpenShaneX) · [View on X](https://x.com/OpenShaneX/status/2132318257462100250) · posted Dec 14, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/pipa-xing-half-hidden-face-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/OpenShaneX/status/2132325911437754530). It belongs to Shane.
@@ -77,7 +79,5 @@ Copied word for word from [where the creator shared it](https://x.com/OpenShaneX
 
 保留每轮原始判断、修改与复评记录。核实全片空间连续、音画同步、无闪烁和穿模，如实说明未通过的项目。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/pipa-xing-half-hidden-face-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

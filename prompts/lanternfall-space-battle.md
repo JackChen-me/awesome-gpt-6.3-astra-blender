@@ -2,6 +2,8 @@
 
 By [Rez](https://x.com/RezAIT00) · [View on X](https://x.com/RezAIT00/status/2131537596882825381) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/lanternfall-space-battle/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/RezAIT00/agent-demos/blob/main/prompts/lanternfall/prompt.md). It belongs to Rez.
@@ -191,7 +193,5 @@ Check your work on rendered stills, not just in your head: wide, medium and the 
 Final reply: what you built, every subagent you used and what it did, what you checked (with still paths), and your weakest points.
 ````
 `````
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/lanternfall-space-battle/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

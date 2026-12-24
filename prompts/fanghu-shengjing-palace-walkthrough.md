@@ -2,6 +2,8 @@
 
 By [Trent](https://x.com/trentct) · [View on X](https://x.com/trentct/status/2131751250756808803) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/fanghu-shengjing-palace-walkthrough/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/trentct/status/2131689800948420682). It belongs to Trent.
@@ -11,7 +13,5 @@ Copied word for word from [where the creator shared it](https://x.com/trentct/st
 
 把这个目标设置为 Goal，持续优化直到达成
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/fanghu-shengjing-palace-walkthrough/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

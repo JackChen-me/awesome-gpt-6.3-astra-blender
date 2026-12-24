@@ -2,6 +2,8 @@
 
 By [なゆえんじん](https://x.com/nayuengin) · [View on X](https://x.com/nayuengin/status/2131482349670166902) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/single-html-cinematic-code-animation/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/nayuengin/status/2131482349670166902). It belongs to なゆえんじん.
@@ -17,7 +19,5 @@ Copied word for word from [where the creator shared it](https://x.com/nayuengin/
 
 Canvas か WebGL で、反射・グロー・奥行きのあるパーティクル・カメラワークまで作り込むこと。60fps を目標にすること。長さは約50秒、ループさせずに終わること。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/single-html-cinematic-code-animation/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

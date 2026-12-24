@@ -2,6 +2,8 @@
 
 By [Nikhil Singh](https://x.com/just_nikhil01) · [View on X](https://x.com/just_nikhil01/status/2132100460861628887) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/opus-5-6-mock-launch-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/just_nikhil01/status/2132185382108442897). It belongs to Nikhil Singh.
@@ -19,7 +21,5 @@ Overall, it should look and feel like an actual Claude launch video, not a gener
 
 And yeah, try to make it fast without compromising the quality.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/opus-5-6-mock-launch-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

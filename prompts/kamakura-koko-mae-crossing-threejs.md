@@ -2,6 +2,8 @@
 
 By [norio](https://x.com/norio) · [View on X](https://x.com/norio/status/2132485780388073814) · posted Dec 14, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/kamakura-koko-mae-crossing-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/norio/status/2132485780388073814). It belongs to norio.
@@ -25,7 +27,5 @@ Copied word for word from [where the creator shared it](https://x.com/norio/stat
 - コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動・歩行し、複数の視点（坂道の上からの定番アングル、踏切の至近距離、海側など）からスクリーンショットを撮影して視覚的に評価してください。スケール感の破綻、ライティングの白飛び・黒つぶれ、オブジェクトの浮き、CG特有の不自然さを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。
 - サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・海面と大気シェーダー」「坂道・線路・国道134号線・海岸線の空間構造」「踏切設備・江ノ電車両・架線・ガードレール・標識などの細部プロップ」「潮風で風化した金属・摩耗したアスファルト・バラストのオリジナルテクスチャ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/kamakura-koko-mae-crossing-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

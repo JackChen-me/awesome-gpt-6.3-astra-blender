@@ -2,6 +2,8 @@
 
 By [KORO](https://x.com/korodesign) · [View on X](https://x.com/korodesign/status/2131615964735348974) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/code-modeled-human-hand/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/korodesign/status/2132137725755347189). It belongs to KORO.
@@ -51,7 +53,5 @@ Copied word for word from [where the creator shared it](https://x.com/korodesign
 - 部分的な修正によって、手全体の形状やバランスが崩れないようにすること。
 - 実写との比較と修正を繰り返し、細部まで完成度を高めること。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/code-modeled-human-hand/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

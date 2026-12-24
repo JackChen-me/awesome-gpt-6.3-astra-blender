@@ -2,6 +2,8 @@
 
 By [w1379](https://space.bilibili.com/403933489) · [View on Bilibili](https://www.bilibili.com/video/BV18LyPz9EeR) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/edinburgh-old-town-cinematic/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/w1379/Edinburgh-Through-the-Lens/blob/main/docs/prompt.md). It belongs to w1379.
@@ -25,7 +27,5 @@ Copied word for word from [where the creator shared it](https://github.com/w1379
 
 我的目标不是普通的三维场景，而是一个真正高质量、有野心、值得展示的爱丁堡历史街区重建作品。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/edinburgh-old-town-cinematic/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

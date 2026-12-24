@@ -2,6 +2,8 @@
 
 By [おのふみ\| 3D×動画生成×個人開発](https://x.com/onofumi_AI) · [View on X](https://x.com/onofumi_AI/status/2131894163415421082) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sunset-lakeside-cpp-metal/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/onofumi_AI/status/2131894163415421082). It belongs to おのふみ\| 3D×動画生成×個人開発.
@@ -95,7 +97,5 @@ PCの性能に応じて内部描画設定を最適化してください。
 
 技術的な判断はあなたに任せます。必要な確認を除き、自律的に制作を進めてください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sunset-lakeside-cpp-metal/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

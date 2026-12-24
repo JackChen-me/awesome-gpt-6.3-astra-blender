@@ -2,6 +2,8 @@
 
 By [石川陽太 Yota Ishikawa](https://x.com/ytiskw) · [View on X](https://x.com/ytiskw/status/2132383645084299631) · posted Dec 14, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/blame-megastructure-shaft-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/ytiskw/status/2132385176642822269). It belongs to 石川陽太 Yota Ishikawa.
@@ -36,7 +38,5 @@ Three.js を使用し、HDR対応のグローバルイルミネーション（�
 - コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動・歩行し、複数の視点（近景ディテールと朽ちたロボット、奈落を見下ろす視点、通路の奥と大型自律ロボットを見通す視点、逆光・ゴッドレイ視点）からスクリーンショットを撮影して視覚的に評価してください。スケール感の破綻（人間サイズに対する構造体やロボットの巨大さが出ているか）、ライティングの白飛び・黒つぶれ、オブジェクトの浮き、CG特有の不自然さを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。
 - サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・ボリューメトリックライト（ゴッドレイ）と大気フォグのシェーダー」「超巨大シャフト・対岸メガストラクチャー・多層連絡橋の遠景と建築シェル」「近景の保守通路・巨大隔壁ゲート・配管/ケーブル束・制御端末・非常灯・グレーチングなどの細部プロップ」「建設者風の大型自律ロボット・朽ちた旧式ロボット残骸の精密モデリングとモーション/発光演出」「風化した打ち放しコンクリート・錆鉄・油汚れ・濡れた路面と水たまりのオリジナルテクスチャ・ラフネスマップ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/blame-megastructure-shaft-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

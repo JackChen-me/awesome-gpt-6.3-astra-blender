@@ -2,6 +2,8 @@
 
 By [bailitian](https://x.com/xlcchun114zp114) · [View on X](https://x.com/xlcchun114zp114/status/2131687729834647844) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/birth-of-a-cloud-science/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/xlcchun114zp114/status/2131687860390826143). It belongs to bailitian.
@@ -29,7 +31,5 @@ Copied word for word from [where the creator shared it](https://x.com/xlcchun114
 
 交付原生 3840×2160、16:9、30fps、60 秒的 MP4，以及完整 Blender 工程、无损 4K 关键帧、可复用的绑定角色、五种独立云模型、原创音轨、生成与渲染脚本。请实际完成制作和渲染，并验证成片规格及工程可用性。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/birth-of-a-cloud-science/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)
