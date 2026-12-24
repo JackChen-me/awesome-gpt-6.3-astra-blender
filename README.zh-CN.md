@@ -4,7 +4,7 @@
 
 **407 个视频 · 134 个附作者提示词 · 2026年12月23日更新**
 
-**新合集：[用 Claude Opus 5.6 做的 67 个视频](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos)**
+**新合集：[用 Claude Opus 5.6 做的 120 个视频](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos)**
 
 大家用 OpenAI 的 GPT-6.3 Astra 做的 Blender 和 3D 视频，下面按类型分组。点缩略图可以在 agentplugins.pro 观看，作者公开了提示词的，一键就能复制（GitHub 不能播放视频）。每个视频都注明了作者，并链接到原帖。
 

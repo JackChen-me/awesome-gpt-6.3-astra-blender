@@ -4,7 +4,7 @@
 
 **407本の動画 · 作者のプロンプト付き 134本 · 2026年12月23日更新**
 
-**新しいリスト：[Claude Opus 5.6 で作られた67本の動画](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos)**
+**新しいリスト：[Claude Opus 5.6 で作られた120本の動画](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos)**
 
 OpenAI の GPT-6.3 Astra で作られた Blender・3D 動画を集めたリストです。下に種類別に並べています。サムネイルを押すと agentplugins.pro で見られ、作者がプロンプトを公開していればワンクリックでコピーできます（GitHub では動画を再生できません）。どの動画にも作者名と元の投稿へのリンクを付けています。
 

@@ -4,7 +4,7 @@
 
 **407 videos · 134 with the creator's prompt · updated Dec 23, 2026**
 
-**New: [67 videos made with Claude Opus 5.6](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos)**
+**New: [120 videos made with Claude Opus 5.6](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos)**
 
 A curated list of Blender and 3D videos people made with OpenAI's GPT-6.3 Astra, grouped by type below. Click a thumbnail to watch it on agentplugins.pro, where you can copy the creator's prompt in one click when they shared one (GitHub can't play video). Each video credits its creator and links to the original post.
 
