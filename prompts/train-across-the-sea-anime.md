@@ -2,6 +2,8 @@
 
 By [阿蔺A-Lin](https://x.com/alin_zone) · [View on X](https://x.com/alin_zone/status/2131582405899419696) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/train-across-the-sea-anime/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/alin_zone/status/2131588082101297499). It belongs to 阿蔺A-Lin.
@@ -91,7 +93,5 @@ Copied word for word from [where the creator shared it](https://x.com/alin_zone/
 
 最终交付完整的 Blender 工程、所有关联素材与纹理、可编辑的动画及摄影机轨道、最终 4K 视频、精选电影级关键帧壁纸，以及每轮迭代的关键改进记录。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/train-across-the-sea-anime/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

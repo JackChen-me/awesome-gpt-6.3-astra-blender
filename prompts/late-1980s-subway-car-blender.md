@@ -2,6 +2,8 @@
 
 By [Semichenko](https://x.com/semichenkko) · [View on X](https://x.com/semichenkko/status/2134801075806830611) · posted Dec 21, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/late-1980s-subway-car-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/semichenkko/status/2134801503160345040). It belongs to Semichenko.
@@ -201,7 +203,5 @@ The final result should feel like an ordinary person recording an empty undergro
 
 Quiet. Nostalgic. Slightly unsettling. Photographically believable.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/late-1980s-subway-car-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

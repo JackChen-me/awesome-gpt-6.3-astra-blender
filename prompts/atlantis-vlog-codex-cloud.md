@@ -2,6 +2,8 @@
 
 By [ファントラ｜カーバンクルと幻想旅行](https://x.com/AIloveU3333333) · [View on X](https://x.com/AIloveU3333333/status/2131951741973516431) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/atlantis-vlog-codex-cloud/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/AIloveU3333333/status/2131952126792548478). It belongs to ファントラ｜カーバンクルと幻想旅行.
@@ -790,7 +792,5 @@ impress me.
 
 自分で見て直して、最高の状態にしてください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/atlantis-vlog-codex-cloud/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

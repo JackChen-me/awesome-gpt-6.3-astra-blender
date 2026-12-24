@@ -2,6 +2,8 @@
 
 By [Shoya Kajita](https://x.com/sho4771k) · [View on X](https://x.com/sho4771k/status/2133521669624914102) · [Play](https://ai.shoya-kajita.com/001/) · posted Dec 17, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/country-station-four-seasons-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/sho4771k/status/2133521669624914102). It belongs to Shoya Kajita.
@@ -29,7 +31,5 @@ HDRレンダリング、物理ベースライティング、環境光、間接�
 【開発ワークフローと品質基準】
 - 添付のリファレンス画像を最優先のビジュアル基準とし、日本のローカル鉄道、無人駅、森林、植生、鉄道車両などの参考画像を積極的に取得して、視覚理解ツールを活用してください。- プリミティブ形状を単純に組み合わせただけのローポリ表現や、ゲームのプロトタイプのような簡素な表現で完成としないでください。- 必要に応じて利用条件を確認した高品質な3DモデルやPBRテクスチャを活用し、不足するアセットは独自に生成してください。- コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動し、初期カメラおよび複数の視点からスクリーンショットを撮影して視覚的に評価してください。- リファレンス画像とレンダリング結果を比較し、植生の密度、葉の形状、電車のスケール、光の方向、影の柔らかさ、色彩、被写界深度、空間の奥行きなどを検証してください。- CG特有の均一な質感、不自然な植物の配置、オブジェクトの浮き、過度な彩度、ライティングの白飛びや黒つぶれを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。- サブエージェントは利用可能な範囲で積極的に活用し、「レンダリング基盤・HDR/GI・大気表現」「樹木・植生・プロシージャルな自然環境」「鉄道車両・線路・架線設備」「駅ホーム・地面・細部プロップ」「PBRマテリアル・テクスチャ生成」「カメラ・ポストプロセス・カラーグレーディング」「アニメーション・パフォーマンス最適化」などを適切に分業・並列化してください。最終的には、単なるリアルな鉄道シミュレーションではなく、自然に侵食されながらも人々の生活の痕跡を残す日本の原風景を、インタラクティブなデジタルアート作品として体験できる空間を完成させてください。一枚のスクリーンショットを切り取ったときに、実写の風景写真と見間違えるほどのクオリティを目指してください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/country-station-four-seasons-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

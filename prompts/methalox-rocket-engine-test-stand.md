@@ -2,6 +2,8 @@
 
 By [Fini.Yang](https://x.com/FiniYang) · [View on X](https://x.com/FiniYang/status/2131436404668612838) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/methalox-rocket-engine-test-stand/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://lab.finiyang.com/#methalox-rocket:split). It belongs to Fini.Yang.
@@ -65,7 +67,5 @@ Work exclusively inside the current working directory. Initialize a clean Vite +
 
 Build, self-verify via headless Chrome Metal screenshots across all 3 modes + Turbopump/Chamber Close-Up + 100% Axial Explode CAD View, fix any visual/bloom/clipping/overlap issues, and ensure `dist-wall/index.html` is cleanly rebuilt and verified at the end.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/methalox-rocket-engine-test-stand/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

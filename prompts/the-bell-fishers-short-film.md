@@ -2,6 +2,8 @@
 
 By [Hayden Bleasel](https://x.com/haydenbleasel) · [View on X](https://x.com/haydenbleasel/status/2132172459340398768) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/the-bell-fishers-short-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/haydenbleasel/status/2132172470140666365). It belongs to Hayden Bleasel.
@@ -213,7 +215,5 @@ Do not include any technical overlays, text, titles, watermarks, or credits in t
 
 Above everything else, I want the viewer to experience something they have never seen before. Make the impossible feel physically real. Make the world beautiful enough that they wish it existed. And by the time the final bell rings, make them understand why someone would go to such extraordinary lengths to bring it home.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/the-bell-fishers-short-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

@@ -43,7 +43,7 @@ jq -c 'select(.stack | index("blender")) | {title, likes, page}' cases.jsonl | h
 | `type` | One of the types above |
 | `stack` | What it was made with besides the model |
 | `author`, `authorUrl` | The creator |
-| `post`, `platform`, `posted`, `likes` | The creator's original post (`post` is null for a few the creator submitted to us directly) |
+| `post`, `platform`, `posted`, `likes` | The creator's original post (`post` is null for a few the creator submitted to us directly, or that we made ourselves) |
 | `play` | Where the creator published it to play, or null |
 | `hasPrompt`, `prompt` | The creator's prompt, word for word, only when they shared it; otherwise null |
 | `promptSource`, `promptUrl` | `creator-post`, `transcribed-from-screenshot` (small typos possible) or `submitted-by-maker`; where it was posted |

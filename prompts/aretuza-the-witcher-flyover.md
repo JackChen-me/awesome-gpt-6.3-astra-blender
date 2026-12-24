@@ -2,6 +2,8 @@
 
 By [Hayden Bleasel](https://x.com/haydenbleasel) · [View on X](https://x.com/haydenbleasel/status/2131798038519967754) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/aretuza-the-witcher-flyover/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/haydenbleasel/status/2131798147118866682). It belongs to Hayden Bleasel.
@@ -27,7 +29,5 @@ Make the scenery as breathtaking and awe-inspiring as possible. Capture the feel
 
 Create your own custom GPU-accelerated renderer in C++ or Rust. Develop the procedural geometry, materials, environmental simulations, lighting systems, and camera choreography necessary to achieve this vision. Work on this for 9 hours, continuously rendering previews, critically evaluating the visual results, and iterating on every aspect of the scene to achieve the highest possible quality. Deliver the final edited cinematic sequence as a single video file, alongside the complete renderer source code.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/aretuza-the-witcher-flyover/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

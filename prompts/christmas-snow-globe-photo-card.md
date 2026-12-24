@@ -2,6 +2,8 @@
 
 By [Nicolechan](https://x.com/stark_nico99) · [View on X](https://x.com/stark_nico99/status/2132092317960220950) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/christmas-snow-globe-photo-card/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/stark_nico99/status/2132092317960220950). It belongs to Nicolechan.
@@ -53,7 +55,5 @@ Copied word for word from [where the creator shared it](https://x.com/stark_nico
 根据设备能力控制粒子数量、像素比和网格复杂度，使操作流畅；加载或 WebGL 不可用时给出清晰英文提示。
 交付时用中文简要说明如何打开、如何更换素材、实际测过的项目，以及仍有的限制。将手机模拟测试与实体手机测试区分说明。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/christmas-snow-globe-photo-card/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

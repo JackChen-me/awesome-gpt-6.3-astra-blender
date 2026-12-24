@@ -2,6 +2,8 @@
 
 By [ついはじめ \| Hajime Tsui](https://x.com/hajimetwi3) · [View on X](https://x.com/hajimetwi3/status/2132837487890550820) · posted Dec 15, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/one-shot-anime-avatar-glb-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/hajimetwi3/status/2132837487890550820). It belongs to ついはじめ \| Hajime Tsui.
@@ -768,7 +770,5 @@ S評価を目標としてください。
 
 妥協せず、最高の作品を目指してください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/one-shot-anime-avatar-glb-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

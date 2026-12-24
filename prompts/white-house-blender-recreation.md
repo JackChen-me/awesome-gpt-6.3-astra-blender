@@ -2,6 +2,8 @@
 
 By [Layton Gott](https://x.com/Layton_Gott) · [View on X](https://x.com/Layton_Gott/status/2131790647367786527) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/white-house-blender-recreation/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/Layton_Gott/status/2131791579882926404). It belongs to Layton Gott.
@@ -28,7 +30,5 @@ Deliver a polished cinematic video, high-resolution stills, the editable Blender
 
 Work independently from research through final production. Do not stop after creating a plan or preliminary prototype. Continue iterating until the result meets a professional architectural visualization quality standard or the approved compute budget is exhausted.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/white-house-blender-recreation/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

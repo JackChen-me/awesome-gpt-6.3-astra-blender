@@ -2,6 +2,8 @@
 
 By [Charlie Hills](https://x.com/charliejhills) · [View on X](https://x.com/charliejhills/status/2131723139512217715) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/brighton-west-pier-1920/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Transcribed from a screenshot [the creator posted](https://x.com/charliejhills/status/2131723141894582522), so small typos are possible. It belongs to Charlie Hills.
@@ -21,7 +23,5 @@ Then build it:
 4. Render 4 hero stills as out/still-1.png to out/still-4.png, each matching the angle of one real historic photo you found, and make out/compare.png showing each still beside its historic photo.
 5. Review your own renders against the photos at least three times, fix what does not match, and note each round in out/review.md.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/brighton-west-pier-1920/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

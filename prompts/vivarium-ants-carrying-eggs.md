@@ -2,6 +2,8 @@
 
 By [Robin Witzner](https://x.com/RobinDenmark) · [View on X](https://x.com/RobinDenmark/status/2131846968884306429) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/vivarium-ants-carrying-eggs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/RobinDenmark/status/2132048981366653329). It belongs to Robin Witzner.
@@ -29,7 +31,5 @@ Do not finish after a first working build. Run the live app in a browser, inspec
 
 You may also use subagents.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/vivarium-ants-carrying-eggs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

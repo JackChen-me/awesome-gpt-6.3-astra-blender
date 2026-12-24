@@ -2,6 +2,8 @@
 
 By [Evan Brooks](https://x.com/w1379_) · [View on X](https://x.com/w1379_/status/2133388597793558759) · posted Dec 17, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/magneto-the-iron-ring-short-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/w1379/Ian-McKellen/blob/main/docs/prompt.md). It belongs to Evan Brooks.
@@ -286,7 +288,5 @@ Copied word for word from [where the creator shared it](https://github.com/w1379
 
 你仍然有完全的自主权，可以合理规划自己的工作。我有点担心自己是不是过早地干预了。因为你最终还要把对白、你可能会选用的音频和场景里的声音结合起来，也许目前还没到那一步。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/magneto-the-iron-ring-short-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

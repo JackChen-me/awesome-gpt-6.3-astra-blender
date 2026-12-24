@@ -2,6 +2,8 @@
 
 By [Fini.Yang](https://x.com/FiniYang) · [View on X](https://x.com/FiniYang/status/2132044487329493245) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/fusang-tree-ten-suns/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://lab.finiyang.com/#fusang-ten-suns:astra). It belongs to Fini.Yang.
@@ -38,7 +40,5 @@ Build a mythic, awe-inspiring Eastern cosmic-fantasy megastructure diorama of **
   - `window.__getSceneMetrics()` (`fps`, `triangles`, `drawCalls`, active preset/mood, hero state)
 - Self-verify in real macOS headless Chrome (`/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` with `--use-gl=angle --use-angle=metal`, `1440×810`) across **4–6 distinct camera presets & hero states**, stitch a clean labeled contact sheet `qa/overview.jpg` + `qa/report.json`, inspect `qa/overview.jpg` yourself, and polish any visual flaws, clipping, dark framing, or HUD overlap before finishing!
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/fusang-tree-ten-suns/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

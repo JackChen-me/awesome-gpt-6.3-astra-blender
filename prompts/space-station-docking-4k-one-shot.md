@@ -2,6 +2,8 @@
 
 By [Duke](https://x.com/pinganai) · [View on X](https://x.com/pinganai/status/2132983796094116139) · posted Dec 15, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/space-station-docking-4k-one-shot/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/pinganai/status/2132983796094116139). It belongs to Duke.
@@ -44,7 +46,5 @@ Copied word for word from [where the creator shared it](https://x.com/pinganai/s
 先检查 1、4.3、8.5、15、25.3、30、35.6、38.85、42.7、53.6、57.68、62.5、66.8、67.95、73 秒静帧，再渲染低分辨率全长预览和 55–70 秒对接特写。修正穿插、跳位、裁切、星点闪烁和声画偏移后再出 4K。正片每帧 4 次时间采样，快门占帧间隔 48%，4 倍 MSAA，主阴影图 6144²。缓存各段均用绝对帧号，不能重置云、外环或曝光。
 交付 4K60 H.264 High 5.2 高码率版、4K60 HEVC hvc1 兼容版和 1080p60 预览版，SDR BT.709、YUV 4:2:0、AAC 48 kHz 立体声、MP4 faststart。全片解码，核对 75 秒和 4500 个画面时间戳，特别实播第 28 秒到片尾并拖动检查，确认无跳播、黑帧、意外定格和音画漂移。提供源码、构建脚本、素材与署名、音轨、摄影机与喷气事件表、重建说明和实测报告。若环境限制某项制作，明确列出已完成与未验证的范围。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/space-station-docking-4k-one-shot/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

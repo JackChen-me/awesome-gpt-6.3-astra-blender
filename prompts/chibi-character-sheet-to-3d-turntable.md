@@ -2,6 +2,8 @@
 
 By [kevinLam](https://x.com/lkzxst) · [View on X](https://x.com/lkzxst/status/2132091969241243897) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/chibi-character-sheet-to-3d-turntable/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/lkzxst/status/2132092104834711587). It belongs to kevinLam.
@@ -14,7 +16,5 @@ Use my uploaded character image in your Python sandbox and directly render a fin
 - 13.0s–16.0s: Switch to Wireframe overlay and zoom in for topology inspection
 Stream raw RGB frames straight to ffmpeg (-c:v libx264 -crf 18 -pix_fmt yuv420p -movflags +faststart) and inspect 4 sample frames yourself before delivering the MP4.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/chibi-character-sheet-to-3d-turntable/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

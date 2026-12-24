@@ -2,6 +2,8 @@
 
 By [Density \| AI 魔法师](https://x.com/Densitylucky) · [View on X](https://x.com/Densitylucky/status/2134576785488793677) · posted Dec 20, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/living-ink-wash-scroll-webgpu/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/EVEDensity/Density-List/blob/main/reels/12/prompt.txt). It belongs to Density \| AI 魔法师.
@@ -221,7 +223,5 @@ QUALITY BAR
 
 Deliver the complete file.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/living-ink-wash-scroll-webgpu/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

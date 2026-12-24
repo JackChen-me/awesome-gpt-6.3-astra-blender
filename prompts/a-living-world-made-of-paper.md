@@ -2,6 +2,8 @@
 
 By [Pradeep Kapoor](https://x.com/pradeepXkapoor) · [View on X](https://x.com/pradeepXkapoor/status/2131778739776401645) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/a-living-world-made-of-paper/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/pradeepXkapoor/status/2131778744964845914). It belongs to Pradeep Kapoor.
@@ -19,7 +21,5 @@ The final sequence should resemble an extraordinarily expensive handcrafted stop
 
 Choose the best available technology stack for rendering beautiful physical materials and sophisticated animation. Do not overengineer. Exercise strong artistic judgement. Generate everything through code, inspect the actual rendered film and improve its weakest moments before delivering the final 4K60 video.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/a-living-world-made-of-paper/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

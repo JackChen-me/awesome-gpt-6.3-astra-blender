@@ -2,6 +2,8 @@
 
 By [子宇](https://x.com/mind2one) · [View on X](https://x.com/mind2one/status/2131581153517932760) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/dusk-creek-medieval-village-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/mind2one/status/2131616110789476436). It belongs to 子宇.
@@ -25,7 +27,5 @@ Copied word for word from [where the creator shared it](https://x.com/mind2one/s
 允许通过 CDN 引入 Three.js 及同版本官方扩展。
 建筑、纹理和其他素材全部通过代码生成，不加载外部模型或图片
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/dusk-creek-medieval-village-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

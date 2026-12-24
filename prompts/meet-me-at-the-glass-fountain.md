@@ -2,6 +2,8 @@
 
 By [Andrew Ginns](https://x.com/AndrewGinns) · [View on X](https://x.com/AndrewGinns/status/2131772820065763656) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/meet-me-at-the-glass-fountain/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/AndrewGinns/status/2131774533363175697). It belongs to Andrew Ginns.
@@ -85,7 +87,5 @@ Use the full **nine hours** of work, with one lead responsible for the historica
 
 **Render feasibility.** Benchmark moving frames after research, before building out the scene. At 120 s and 24 fps there are 2,880 frames. Leaving 20 minutes of the delivery hour for checks means a full render then would need to average under 0.83 s per frame before overhead. Start rendering finished shots during the build, check free disk space and reuse unchanged shots. Aim for native 3840 × 2160. If time is tight, use native 1920 × 1080 and keep the crowd moving. Give remaining time to the weakest shot, its sound and another full playback.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/meet-me-at-the-glass-fountain/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

@@ -2,6 +2,8 @@
 
 By [栗松](https://x.com/kuri_matsu1) · [View on X](https://x.com/kuri_matsu1/status/2132109001873870912) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/porsche-911-engine-8bit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/kuri_matsu1/status/2132109001873870912). It belongs to 栗松.
@@ -37,7 +39,5 @@ Copied word for word from [where the creator shared it](https://x.com/kuri_matsu
 
 完成動画を自ら確認し、問題があれば修正し、SNSに投稿できるMP4ファイルとして納品すること。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/porsche-911-engine-8bit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

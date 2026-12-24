@@ -2,6 +2,8 @@
 
 By [Artificial World](https://x.com/ARTiV3RSE) · [View on X](https://x.com/ARTiV3RSE/status/2131848350781620703) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/hanging-gardens-of-babylon-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/ARTiV3RSE/status/2131870435193082243). It belongs to Artificial World.
@@ -468,7 +470,5 @@ The final experience should feel alive, historically believable, extraordinarily
 
 Begin by inspecting my local hardware, verifying Blender and GPU access, establishing the project directory, and conducting the historical research. Then proceed with production. Save these complete project requirements as PROJECT_REQUIREMENTS.md. I am using GPT-6.3 Astra at Extra High reasoning effort with a ChatGPT Plus subscription. Prioritize efficient token usage, local GPU rendering, reusable automation, and persistent project checkpoints. Work autonomously and make meaningful progress without requiring repeated instructions from me. If the session is interrupted, ensure another session can resume from the latest checkpoint.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/hanging-gardens-of-babylon-blender/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

@@ -2,6 +2,8 @@
 
 By [Hailey](https://x.com/HaileyAILabs) · [View on X](https://x.com/HaileyAILabs/status/2131968506891505923) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/howls-moving-castle-above-clouds/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/HaileyAILabs/status/2132063083959042348). It belongs to Hailey.
@@ -290,7 +292,5 @@ HOWL'S MOVING CASTLE — ABOVE THE CLOUDS
 
 让观众第一眼感到惊艳，第二眼开始欣赏细节，最后产生一种想要进入这个世界生活的冲动。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/howls-moving-castle-above-clouds/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

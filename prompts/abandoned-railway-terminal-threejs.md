@@ -2,6 +2,8 @@
 
 By [Max7](https://x.com/max7dev) · [View on X](https://x.com/max7dev/status/2131820088084906209) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/abandoned-railway-terminal-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/max7dev/status/2131824568675213817). It belongs to Max7.
@@ -35,7 +37,5 @@ Deliver a clean, documented repository with reproducible lighting and asset pipe
 
 No pre-rendered backgrounds, fake gameplay or flashlight-dependent lighting. Let the world itself be the spectacle.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/abandoned-railway-terminal-threejs/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)

@@ -2,6 +2,8 @@
 
 By [JL](https://x.com/LJL06019) · [View on X](https://x.com/LJL06019/status/2131961337014268328) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/forbidden-city-after-snow/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/LJL06019/status/2131961405222137977). It belongs to JL.
@@ -15,7 +17,5 @@ Copied word for word from [where the creator shared it](https://x.com/LJL06019/s
 
 请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从明清礼制与历史还原、古建木构与斗拱比例、冰雪物理与自然做旧（如积雪堆叠逻辑、雪地脚印压实层次、冰凌形态与折射、融雪湿痕）、冬日冷暖光影与清冷空气通透感、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽（如死白无层次的积雪、排列过于整齐的冰凌、贴图感过重的脚印、缺乏融雪湿润过渡的墙面），并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了大雪初霁的盛清紫禁城拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/gpt-6-3-astra/forbidden-city-after-snow/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
 
 [All videos in this collection](../README.md)
