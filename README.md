@@ -27,6 +27,8 @@ A curated list of Blender and 3D videos people made with OpenAI's GPT-6.3 Astra,
 npx skills add JackChen-me/awesome-gpt-6.3-astra-blender
 ```
 
+**Make your own:** [How to make a Blender film with Claude Code for 20 cents of GPU time](https://agentplugins.pro/guides/blender-film-with-claude-code/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)
+
 ## Contents
 
 - [Recently added](#recently-added)
