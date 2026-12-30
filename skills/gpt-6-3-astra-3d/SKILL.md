@@ -1,11 +1,11 @@
 ---
 name: gpt-6-3-astra-3d
-description: "Find real Blender and 3D videos people made with GPT-6.3 Astra (407 so far): scenes, characters, product shots and clay animation, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a 3D scene, film or render they want to make with GPT-6.3 Astra, Codex or Claude Code, or asks what GPT-6.3 Astra can do in Blender."
+description: "Find real Blender and 3D videos people made with GPT-6.3 Astra (379 so far): scenes, characters, product shots and clay animation, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a 3D scene, film or render they want to make with GPT-6.3 Astra, Codex or Claude Code, or asks what GPT-6.3 Astra can do in Blender."
 ---
 
 # Blender and 3D videos made with GPT-6.3 Astra
 
-[awesome-gpt-6.3-astra-blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) collects Blender and 3D videos made with GPT-6.3 Astra, 407 so far, 134 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added (we count how often it's fetched, to see whether this skill gets used):
+[awesome-gpt-6.3-astra-blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) collects Blender and 3D videos made with GPT-6.3 Astra, 379 so far, 132 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added (we count how often it's fetched, to see whether this skill gets used):
 
 ```
 https://agentplugins.pro/skill-data/gpt-6-3-astra-3d/cases.jsonl
