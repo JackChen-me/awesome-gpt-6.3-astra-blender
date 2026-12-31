@@ -2,7 +2,7 @@
 
 [English](other.md) · **简体中文** · [日本語](other.ja.md)
 
-**[在 agentplugins.pro 看全部 304 个视频 →](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 查看全部 304 个视频 →](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · [回到完整清单](../README.zh-CN.md)
 
 - **[给 Opus 5.6 做的模拟发布片](https://agentplugins.pro/ai-videos/gpt-6-3-astra/opus-5-6-mock-launch-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · 作者：[Nikhil Singh](https://x.com/just_nikhil01) · [在 X 上查看](https://x.com/just_nikhil01/status/2132100460861628887) · [提示词](https://agentplugins.pro/ai-videos/gpt-6-3-astra/opus-5-6-mock-launch-film/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender#prompt)<br>作者用 Astra 给 Opus 5.6 做的 20 秒模拟发布片：日全食时的日冕、发光的细胞和水珠，最后是黑暗中的标题。
 - **[NOCTILUCA：机器码写的 16 KiB demo](https://agentplugins.pro/ai-videos/gpt-6-3-astra/noctiluca-16k-machine-code-demo/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · 作者：[Riley Goodside](https://x.com/goodside) · [在 X 上查看](https://x.com/goodside/status/2132004419512549836) · [提示词](https://agentplugins.pro/ai-videos/gpt-6-3-astra/noctiluca-16k-machine-code-demo/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender#prompt)<br>一分钟的 demo，本身是一个 16 KiB 的 x86-64 Linux 可执行文件，作者说是 Astra 不用汇编器和编译器、逐字节写出来的。每帧在 3D 里渲染 524,288 个粒子，还自己合成立体声音乐。

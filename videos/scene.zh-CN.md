@@ -2,7 +2,7 @@
 
 [English](scene.md) · **简体中文** · [日本語](scene.ja.md)
 
-**[在 agentplugins.pro 看全部 304 个视频 →](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 查看全部 304 个视频 →](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · [回到完整清单](../README.zh-CN.md)
 
 - **[1966 年大火前的苏特罗浴场](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sutro-baths-san-francisco/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · 作者：[Sharif Shameem](https://x.com/sharifshameem) · [在 X 上查看](https://x.com/sharifshameem/status/2131470229683548483) · [提示词](https://agentplugins.pro/ai-videos/gpt-6-3-astra/sutro-baths-san-francisco/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender#prompt)<br>旧金山苏特罗浴场的 60 秒 4K 穿越镜头，依据历史建筑图纸和老照片在 Blender 中重建。
 - **[1860 年被毁前的圆明园](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/old-summer-palace-1860-restoration/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · 作者：[数字生命卡兹克](https://x.com/Khazix0918) · [在 X 上查看](https://x.com/Khazix0918/status/2132275712455540912) · [提示词](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/old-summer-palace-1860-restoration/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender#prompt)<br>一部 92 秒的原生 4K Blender 影片，从今天的遗址开始，时光倒流回被焚毁之前的圆明园：大水法、海晏堂的十二生肖水力钟、皇帝的书房，以及飞越福海的镜头。作者说用持续模式工作了 24 小时，参考了 300 多份历史资料。

@@ -2,7 +2,7 @@
 
 [English](character.md) · **简体中文** · [日本語](character.ja.md)
 
-**[在 agentplugins.pro 看全部 304 个视频 →](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 查看全部 304 个视频 →](https://agentplugins.pro/zh/ai-videos/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · [回到完整清单](../README.zh-CN.md)
 
 - **[复刻《蜘蛛侠：英雄无归》中的一场戏](https://agentplugins.pro/ai-videos/gpt-6-3-astra/spider-man-no-way-home-recreation/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · 作者：[Tim Tsui](https://x.com/TimTsuiAI) · [在 X 上查看](https://x.com/TimTsuiAI/status/2131591980715221248) · [提示词](https://agentplugins.pro/ai-videos/gpt-6-3-astra/spider-man-no-way-home-recreation/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender#prompt)<br>用代码复刻《蜘蛛侠：英雄无归》中的一个场景，角色、动画、灯光和运镜都对齐原片镜头。用 C++、Python、Blender 和 Metal 制作。
 - **[用代码建模、对照视频还原的人手](https://agentplugins.pro/ai-videos/gpt-6-3-astra/code-modeled-human-hand/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender)** · 作者：[KORO](https://x.com/korodesign) · [在 X 上查看](https://x.com/korodesign/status/2131615964735348974) · [提示词](https://agentplugins.pro/ai-videos/gpt-6-3-astra/code-modeled-human-hand/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-blender#prompt)<br>一只完全用代码建模、用 Three.js 渲染的写实人手，对照作者自己手部的视频做了匹配。没用 Blender。
